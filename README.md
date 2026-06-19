@@ -5,3 +5,11 @@ avanzar nuestros conocimientos.
 
 
 <img width="343" height="539" alt="Anotación 2026-06-19 104653" src="https://github.com/user-attachments/assets/47ec90a0-5425-4198-9abf-e4e2fe1c849e" />
+
+
+
+
+
+https://github.com/user-attachments/assets/5015e041-0901-4671-941e-f87f75961082
+
+
